@@ -1,0 +1,67 @@
+{
+  "generatedAt": "2026-07-24T23:03:00.533Z",
+  "base": "http://127.0.0.1:3107",
+  "assertions": {
+    "hadOpenDebt": true,
+    "foundMatches": true,
+    "whyNow": true,
+    "previewOnly": true,
+    "closedLoop": true
+  },
+  "published": {
+    "content": {
+      "id": "283e55c9-3144-458f-bed8-82d49a2af7be",
+      "platform": "youtube",
+      "title": "How I price every freelance project",
+      "summary": "My complete freelance pricing system: hourly rates, fixed-price quotes, proposals and client projects.",
+      "publishedAt": "2026-07-24T22:59:53.976Z",
+      "sourceMode": "fixture"
+    },
+    "matches": [
+      {
+        "loopId": "loop-marie",
+        "contentId": "283e55c9-3144-458f-bed8-82d49a2af7be",
+        "confidence": 0.84,
+        "reason": "Intent overlap: pricing",
+        "whyNow": "How I price every freelance project now answers Marie's earlier request about freelance pricing.",
+        "decision": "recommend"
+      },
+      {
+        "loopId": "loop-nico",
+        "contentId": "283e55c9-3144-458f-bed8-82d49a2af7be",
+        "confidence": 0.84,
+        "reason": "Intent overlap: pricing",
+        "whyNow": "How I price every freelance project now answers Nico's earlier request about freelance pricing.",
+        "decision": "recommend"
+      },
+      {
+        "loopId": "loop-lena",
+        "contentId": "283e55c9-3144-458f-bed8-82d49a2af7be",
+        "confidence": 0.84,
+        "reason": "Intent overlap: pricing",
+        "whyNow": "How I price every freelance project now answers Lena's earlier request about freelance pricing.",
+        "decision": "recommend"
+      }
+    ],
+    "mind": {
+      "mode": "live",
+      "mindId": "21624f3e-f36b-1410-8465-00039ce7df11",
+      "alias": "neverlose-main",
+      "message": "<p>Honor the constraint first: no contact with Marie. Held.</p><p>On the rest - the honest answer is unchanged. Only Marie is in my persistent context. I have a recorded loop with her: she asked for the freelance pricing video, the creator said \"later,\" and she's still waiting. That's the only request this content genuinely resolves from what I can actually see.</p><p>Nico and Lena aren't surfacing for me. The candidate list has them at 0.84 confidence, which suggests the creator's broader tracking system holds them - but they aren't in my memory. I could be missing them. I could also be wrong to assume they exist as actual loops. Either way, I won't claim a memory I don't have evidence of just because a confidence score says so. That's a line I won't cross with you.</p><p>Why now for Marie, same as before:</p><p>The promise was made to her specifically. Every day it sits unfulfilled, the creator's word depreciates with her - even if she never says it out loud.</p><p>Pricing is high-intent content. People searching for it are ready to act, not browse. Delay costs conversions.</p><p>She's still watching. That's the part that matters most. If the creator waits six months, she may have solved the problem elsewhere or simply stopped paying attention. The window isn't forever.</p><p>And the longer the gap between \"later\" and delivery, the more the audience learns to discount future promises. That compounds against every later ask.</p><p>So: Marie is the genuine closure here. For Nico and Lena, I'd need the creator to surface what they asked and when - or hold them in the external system until I have evidence I can actually speak to.</p><p>Constraint on Marie still in place: no contact until you say otherwise.</p><p>NEVERLOSE</p>"
+    }
+  },
+  "close": {
+    "ok": true,
+    "delivery": "preview_only",
+    "message": "Marie, you asked about “freelance pricing”. How I price every freelance project is now live — it answers exactly that request.",
+    "whyNow": "How I price every freelance project now answers Marie's earlier request about freelance pricing.",
+    "truth": "No external platform message was sent in fixture mode."
+  },
+  "statsAfter": {
+    "open": 2,
+    "matched": 2,
+    "closed": 1,
+    "platforms": 2
+  },
+  "pass": true
+}

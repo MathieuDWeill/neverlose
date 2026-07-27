@@ -1,0 +1,10 @@
+{
+  "loops": [
+    {"id":"loop-marie","viewerId":"yt-marie","viewerName":"Marie","platform":"youtube","text":"Could you make a video explaining how you actually price freelance projects?","intent":"freelance pricing","creatorPromise":"Yes — I'll cover my pricing system in a future video.","createdAt":"2026-04-29T10:00:00.000Z","status":"open","sourceMode":"fixture"},
+    {"id":"loop-jay","viewerId":"dc-jay","viewerName":"Jay","platform":"discord","text":"Please explain taxes for freelancers next.","intent":"freelance taxes","createdAt":"2026-05-05T12:00:00.000Z","status":"open","sourceMode":"fixture"},
+    {"id":"loop-ana","viewerId":"yt-ana","viewerName":"Ana","platform":"youtube","text":"Can you share the contract template you mentioned?","intent":"freelance contract template","createdAt":"2026-05-07T15:00:00.000Z","status":"open","sourceMode":"fixture"},
+    {"id":"loop-nico","viewerId":"dc-nico","viewerName":"Nico","platform":"discord","text":"Would love a breakdown of how you quote fixed-price client work.","intent":"freelance pricing","createdAt":"2026-05-13T09:30:00.000Z","status":"open","sourceMode":"fixture"},
+    {"id":"loop-lena","viewerId":"yt-lena","viewerName":"Lena","platform":"youtube","text":"How do you decide between hourly and project pricing?","intent":"freelance pricing","createdAt":"2026-05-17T13:10:00.000Z","status":"open","sourceMode":"fixture"}
+  ],
+  "content": [{"id":"content-origin","platform":"youtube","title":"How I became a freelance designer","summary":"My path from first client to running a sustainable independent design business.","publishedAt":"2026-05-01T08:00:00.000Z","sourceMode":"fixture"}]
+}

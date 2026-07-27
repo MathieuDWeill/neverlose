@@ -1,0 +1,11 @@
+import type { AudienceLoop, ContentItem, MatchResult } from "./types.js";
+const stop=new Set(["the","a","an","and","or","to","of","in","on","for","how","i","you","your","my","is","it","this","that","can","could","would","about","please","make","video"]);
+const synonyms:Record<string,string[]>={pricing:["price","prices","pricing","rate","rates","quote","quotes"],taxes:["tax","taxes","vat"],contract:["contract","agreement","template"],freelance:["freelance","freelancer","client","project"]};
+const genericIntentTerms=new Set(["freelance"]);
+function normalize(text:string){let t=text.toLowerCase();for(const [root,words] of Object.entries(synonyms))for(const w of words)t=t.replace(new RegExp(`\\b${w}\\b`,`g`),root);return t;}
+export function terms(text:string){return new Set(normalize(text).replace(/[^a-z0-9 ]/g," ").split(/\s+/).filter(x=>x.length>2&&!stop.has(x)));}
+export function similarity(a:string,b:string){const A=terms(a),B=terms(b);if(!A.size||!B.size)return 0;const inter=[...A].filter(x=>B.has(x)).length;return inter/Math.sqrt(A.size*B.size);}
+export function matchOpenLoops(loops:AudienceLoop[],content:ContentItem,threshold=.38):MatchResult[]{
+ const contentText=`${content.title} ${content.summary}`; const contentTerms=terms(contentText);
+ return loops.filter(l=>l.status==="open").map(l=>{const intentTerms=terms(l.intent);const body=`${l.intent} ${l.text} ${l.creatorPromise||""}`;let score=similarity(body,contentText);const hits=[...intentTerms].filter(t=>contentTerms.has(t));const specificHits=hits.filter(t=>!genericIntentTerms.has(t));if(specificHits.length)score=Math.max(score,.78+Math.min(.16,specificHits.length*.06));else if(hits.length)score=Math.min(score,threshold-.01);score=Math.min(.98,Number(score.toFixed(2)));const recommend=score>=threshold;const whyNow=specificHits.length?`${content.title} now answers ${l.viewerName}'s earlier request about ${l.intent}.`:`New content meaningfully overlaps an unresolved request from ${l.viewerName}.`;return {loopId:l.id,contentId:content.id,confidence:score,reason:specificHits.length?`Intent overlap: ${specificHits.join(", ")}`:"Semantic overlap with an unresolved audience request",whyNow,decision:recommend?("recommend" as const):("ignore" as const)};}).filter(m=>m.decision==="recommend").sort((a,b)=>b.confidence-a.confidence);
+}

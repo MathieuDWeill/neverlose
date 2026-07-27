@@ -1,0 +1,8 @@
+file '/Users/mathieu/Project/06_DoraHacks/neverlose/artifacts/video/source/segments/01.mp4'
+file '/Users/mathieu/Project/06_DoraHacks/neverlose/artifacts/video/source/segments/02.mp4'
+file '/Users/mathieu/Project/06_DoraHacks/neverlose/artifacts/video/source/segments/03.mp4'
+file '/Users/mathieu/Project/06_DoraHacks/neverlose/artifacts/video/source/segments/04.mp4'
+file '/Users/mathieu/Project/06_DoraHacks/neverlose/artifacts/video/source/segments/05.mp4'
+file '/Users/mathieu/Project/06_DoraHacks/neverlose/artifacts/video/source/segments/06.mp4'
+file '/Users/mathieu/Project/06_DoraHacks/neverlose/artifacts/video/source/segments/07.mp4'
+file '/Users/mathieu/Project/06_DoraHacks/neverlose/artifacts/video/source/segments/08.mp4'

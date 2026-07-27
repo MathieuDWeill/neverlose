@@ -1,0 +1,16 @@
+{
+  "fileExists": true,
+  "path": "/Users/mathieu/Project/06_DoraHacks/neverlose/artifacts/video/neverlose_final_demo.mp4",
+  "duration": 95,
+  "width": 1920,
+  "height": 1080,
+  "codec": "h264",
+  "audioPresent": true,
+  "audioCodec": "aac",
+  "voiceoverEngine": "edge-tts en-US-AriaNeural",
+  "captionsTextTreatmentPresent": true,
+  "secretsScanCompleted": true,
+  "finalInspectionCompleted": true,
+  "thumbnailPath": "/Users/mathieu/Project/06_DoraHacks/neverlose/artifacts/video/neverlose_thumbnail.png",
+  "secretScanNote": "No real credential found; strings scan had no API key/token material."
+}

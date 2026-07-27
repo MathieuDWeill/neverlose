@@ -1,0 +1,6 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {matchOpenLoops,similarity} from '../src/matcher.js';import type {AudienceLoop,ContentItem} from '../src/types.js';
+const loops:AudienceLoop[]=[{id:'1',viewerId:'v',viewerName:'Marie',platform:'youtube',text:'How do you price freelance projects?',intent:'freelance pricing',createdAt:'2026-01-01',status:'open'},{id:'2',viewerId:'x',viewerName:'Jay',platform:'discord',text:'Explain taxes',intent:'freelance taxes',createdAt:'2026-01-01',status:'open'}];const content:ContentItem={id:'c',platform:'youtube',title:'How I price every freelance project',summary:'Rates, pricing and fixed-price proposals',publishedAt:'2026-07-01'};
+test('pricing synonyms normalize',()=>assert.ok(similarity('pricing rates','price quote rates')>.3));
+test('relevant loop ranks first',()=>{const m=matchOpenLoops(loops,content);assert.ok(m.length>=1);assert.equal(m[0].loopId,'1');assert.ok(m[0].confidence>=.78);assert.match(m[0].whyNow,/Marie/)});
+test('closed loops are never recommended',()=>assert.equal(matchOpenLoops([{...loops[0],status:'closed'}],content).length,0));
+test('unrelated content stays silent',()=>assert.equal(matchOpenLoops(loops,{...content,title:'My camera bag',summary:'Lenses and tripods'}).length,0));
