@@ -38,15 +38,15 @@ AI Agent: Yes
 
 ## GitHub / GitLab / Bitbucket Link
 
-Paste the public repository URL here after pushing:
+Public repository URL:
 
-`TODO: https://github.com/<owner>/<repo>`
+`https://github.com/MathieuDWeill/neverlose`
 
 ## Project Website
 
 Optional. If no hosted site is deployed, leave blank or use the GitHub repository.
 
-`TODO: optional hosted URL`
+`https://github.com/MathieuDWeill/neverlose`
 
 ## Demo Video
 
@@ -64,7 +64,7 @@ Suggested YouTube metadata:
 
 At least one required by DoraHacks. Use Mathieu's real public profile or project account.
 
-`TODO: https://x.com/<handle>`
+`https://github.com/MathieuDWeill`
 
 Optional additional links:
 

@@ -2,10 +2,10 @@
 
 ## Required By DoraHacks
 
-- Code repository: TODO public GitHub/GitLab/Bitbucket URL.
+- Code repository: `https://github.com/MathieuDWeill/neverlose`.
 - Demo video: `artifacts/video/neverlose_final_demo.mp4`.
 - BUIDL logo: `artifacts/submission/neverlose_buidl_logo.png`.
-- At least one social link: TODO real profile URL.
+- At least one social link: `https://github.com/MathieuDWeill`.
 
 ## Hackathon Requirements
 
